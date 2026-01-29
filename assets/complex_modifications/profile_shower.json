@@ -1,0 +1,21 @@
+{
+    "title": "Profile Shower",
+    "rules": [
+        {
+            "description": "Show current profile using Cmd-Shift-2",
+            "manipulators": [
+                {
+                    "from": {
+                        "key_code": "2",
+                        "modifiers": {
+                            "mandatory": ["left_shift", "left_command"],
+                            "optional": ["any"]
+                        }
+                    },
+                    "to": [{ "shell_command": "~/.config/karabiner/assets/scripts/profile_shower.sh" }],
+                    "type": "basic"
+                }
+            ]
+        }
+    ]
+}
